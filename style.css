@@ -1,0 +1,120 @@
+*{
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+}
+#navbaar{
+  position: sticky;
+  top: 0px;
+  z-index: 10; 
+  background: black !important;
+}
+span{
+   color: aliceblue;
+   margin-left: 5px;
+   font-weight: 700;
+   font-style: italic;
+
+}
+#adsd{
+  background: black !important;
+  backdrop-filter: blur(100px);
+}
+#hhd img{
+  width: 100%;
+  height: auto;
+  border-radius: 50% !important;
+  max-width: 70px;
+} 
+.lightt{
+  font-weight: 700 !important;
+  z-index: 10;
+  border-radius: 15px !important;
+  padding: 10px !important;
+  border: 4px solid black !important;
+  position: fixed;
+  bottom: 50px;
+  right: 30px;
+}
+.image1 img{
+ width: 100%;
+ height: auto;
+ background-size: cover;
+
+}
+.imagess{
+  width: 100%;
+  height: auto;
+
+}
+.asass{
+  background-color: black !important;
+}
+.ayana img{
+  width: 100%;
+  height: auto;
+  max-width: 300px;
+  max-height: 230px;
+
+}
+.our{
+  font-size: x-large;
+  padding-bottom: 10px;
+  text-align: center;
+
+}
+.aboutcard{
+  font-size: medium;
+  background-color: black;
+  border-radius: 4px;
+
+}
+.small{
+  display: flex;
+  justify-content: center;
+}
+#map{
+ width: 100%;
+ height: auto;
+}
+form input {
+
+ padding-left: 25px;
+ border-radius: 5px solid blue !important;
+
+}
+#name{
+  background-image: url(images/name.svg);
+  background-repeat: no-repeat;
+}
+
+#email{
+  background-image: url(images/emailicon.svg);
+  background-repeat: no-repeat;
+}
+.footer{
+
+  background-color: black;
+}
+.logofooter img {
+  width: 100%;
+  height: auto;
+  margin-top: 10px;
+  border-radius: 50% !important;
+  max-width: 70px;
+
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
